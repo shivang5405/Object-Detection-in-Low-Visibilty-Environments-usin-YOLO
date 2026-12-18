@@ -2,7 +2,7 @@
 
 A real-time, multi-camera person analytics system built on YOLOv8. It reads several live or recorded video streams, detects people, tracks each person with a persistent global ID, filters people by clothing colour, and shows live counts and annotated video on a web dashboard.
 
-> **Project status.** The detection, tracking, colour filtering, backend and dashboard are working. A dedicated low-visibility enhancement stage (CLAHE, dehazing, learned enhancement) is the planned next step and is **not** part of the current pipeline. See [Roadmap](#roadmap).
+> **Project status.** The detection, tracking, colour filtering, backend and dashboard are working. A dedicated low-visibility enhancement stage (CLAHE, dehazing, learned enhancement) is the planned next step and is **not** part of the current pipeline. 
 
 ## Features
 
@@ -140,15 +140,6 @@ Measured with three concurrent camera streams on an NVIDIA RTX-class GPU with 12
 - The colour classifier overfits after a few epochs and struggles with grey, white and black, and with blue versus green.
 - The system has not yet been tested on dark, hazy or aerial footage.
 - The dashboard contains a gender filter control that is a placeholder and is not backed by a model.
-
-## Roadmap
-
-- [ ] Low-visibility enhancement module before detection (gamma correction, CLAHE, dark channel prior, Zero-DCE or AOD-Net)
-- [ ] Benchmark on ExDark (night), RTTS (haze) and VisDrone (aerial) datasets
-- [ ] Integrate the trained colour classifier into the live pipeline
-- [ ] Fine-tune the detector on artificially darkened and fogged images
-- [ ] Drone video input with tiled inference for small people
-- [ ] Log per-camera FPS and latency; alert when a target colour appears
 
 ## Privacy
 
